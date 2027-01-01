@@ -9,4 +9,4 @@
 4. 아파트 공동현관 로비폰에서 해당 동호수 호출시 어플과의 통화 기능 추가
 5. 세대관리자 및 세대원들 관리 기능 추가
 
-<img src="C:\Users\USER\Desktop\깃허브_LinxPass\call.png">
+<img src=".\C:\Users\USER\Desktop\깃허브_LinxPass\call.png">
